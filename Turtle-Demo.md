@@ -1,0 +1,1 @@
+python -m turtledemo[海龟绘图](https://docs.python.org/zh-cn/3/library/turtle.html#module-turtledemo)
